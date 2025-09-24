@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin './hero.js';
+
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+@layer utilities {
+  .container {
+    @apply mx-auto;
+  }
+}
+
+input,
+input::placeholder {
+  color: #ffffff !important;
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-box-shadow: 0 0 0px 1000px #222222 inset !important;
+  box-shadow: 0 0 0px 1000px #222222 inset !important;
+  caret-color: #ffffff !important;
+}
